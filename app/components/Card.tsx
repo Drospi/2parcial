@@ -8,7 +8,7 @@ type PropsCard = {
 
 const Card = ({color}: PropsCard) => {
   return (
-    <div>
+    <div className="flex flex-col gap-5 items-center justify-center bg-white text-black w-120 rounded-lg">
         <Title color={color}></Title>
         <Description></Description>
         <Date></Date>
